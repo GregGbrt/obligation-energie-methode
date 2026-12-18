@@ -1,0 +1,11 @@
+cle,producteur,millesime_ou_releve,url_officielle,licence
+parkings,"IGN, BD TOPO (équipement de transport, nature Parking), service WFS de la Géoplateforme",relevé 2026-10-24,https://geoservices.ign.fr/bdtopo,Licence Ouverte 2.0 Etalab
+batiments,"IGN, BD TOPO (bâtiments, usages Commercial et services et Sportif), service WFS de la Géoplateforme",relevé 2026-10-24,https://geoservices.ign.fr/bdtopo,Licence Ouverte 2.0 Etalab
+operat,"ADEME, consommation énergétique des bâtiments tertiaires par commune (déclarations OPERAT)",consommations 2024 (relevé 2026-12-07),https://data.ademe.fr/datasets/consommation-tertiaire-commune,Licence Ouverte
+dpe,"ADEME, DPE tertiaire depuis juillet 2021",relevé 2026-12-07,https://data.ademe.fr/datasets/dpe01tertiaire,Licence Ouverte 2.0
+dpe_logements,"ADEME, DPE des logements existants depuis juillet 2021 (appartements)",relevé 2026-12-07,https://data.ademe.fr/datasets/dpe03existant,Licence Ouverte 2.0
+beges,"ADEME, bilans de gaz à effet de serre publiés",relevé 2026-12-07,https://data.ademe.fr/datasets/bilan-ges,Licence Ouverte 2.0
+irve,"data.gouv.fr, base nationale des infrastructures de recharge (fichier consolidé)",relevé 2026-12-07,https://www.data.gouv.fr/datasets/5448d3e0c751df01f85d0572/,Licence Ouverte
+coproprietes,"ANAH, registre national d'immatriculation des copropriétés, fichier T3 2025",relevé 2026-12-07,https://www.data.gouv.fr/datasets/62da71c068871f4c54258c7c/,Licence Ouverte 2.0
+photovoltaique,"ODRÉ, registre national des installations de production et de stockage d'électricité (filière solaire)",registre du 2026-11-10,https://odre.opendatasoft.com/explore/dataset/registre-national-installation-production-stockage-electricite-agrege/,Licence Ouverte 2.0
+consommations,"SDES et ODRÉ, consommation annuelle d'électricité et de gaz par département, secteur tertiaire",2025 (référence 2019),https://odre.opendatasoft.com/explore/dataset/conso-departement-annuelle/,Licence Ouverte 2.0

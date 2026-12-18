@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "Si vous réutilisez ces données, merci de citer la source comme ci-dessous."
+title: "Obligation Énergie : obligations énergie des bâtiments professionnels par département"
+type: dataset
+authors:
+  - name: "Obligation Énergie"
+    website: "https://obligation-energie.fr/"
+url: "https://obligation-energie.fr/observatoire/"
+repository-code: "https://github.com/GregGbrt/obligation-energie-methode"
+license: etalab-2.0
+keywords:
+  - loi APER
+  - ombrières de parking
+  - décret tertiaire
+  - OPERAT
+  - DPE tertiaire
+  - bornes de recharge
+  - copropriétés
+  - départements
