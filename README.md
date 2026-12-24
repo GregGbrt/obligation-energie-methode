@@ -11,6 +11,8 @@ Le code du site n'est pas ici.
 - Méthode et sources du site : https://obligation-energie.fr/a-propos/
 - Historique des textes : https://obligation-energie.fr/historique-des-textes/
 - Organisation sur data.gouv.fr : https://www.data.gouv.fr/organizations/obligation-energie
+- Jeu de données par département sur data.gouv.fr : https://www.data.gouv.fr/datasets/obligations-energie-des-batiments-professionnels-par-departement-parkings-aper-decret-tertiaire-dpe-bornes-coproprietes
+- Modules gratuits à intégrer (copropriété, département) : https://obligation-energie.fr/integrer-le-widget/
 
 ## Ce que couvrent les données
 
